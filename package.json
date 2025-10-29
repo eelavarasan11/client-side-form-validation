@@ -1,0 +1,74 @@
+{
+  "name": "@client-side-validations/simple-form",
+  "description": "Client Side Validations Simple Form plugin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DavyJonesLocker/client_side_validations-simple_form.git"
+  },
+  "keywords": [
+    "rails",
+    "browser",
+    "client side validations",
+    "simple form"
+  ],
+  "author": "Geremia Taglialatela <tagliala.dev@gmail.com>",
+  "contributors": [],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/DavyJonesLocker/client_side_validations-simple_form/issues"
+  },
+  "homepage": "https://github.com/DavyJonesLocker/client_side_validations-simple_form",
+  "scripts": {
+    "build": "rollup -c",
+    "test": "test/javascript/run-qunit.mjs"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@rollup/plugin-babel": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "chrome-launcher": "^1.2.1",
+    "eslint": "^9.37.0",
+    "eslint-plugin-compat": "^6.0.2",
+    "neostandard": "^0.12.2",
+    "puppeteer-core": "^24.24.1",
+    "rollup": "^4.52.4",
+    "rollup-plugin-copy": "^3.5.0"
+  },
+  "peerDependencies": {
+    "@client-side-validations/client-side-validations": "^0.4.0"
+  },
+  "main": "dist/simple-form.js",
+  "module": "dist/simple-form.esm.js",
+  "engines": {
+    "node": ">= 18.12"
+  },
+  "packageManager": "pnpm@10.10.0",
+  "browserslist": [
+    ">= 0.5%",
+    "last 2 major versions",
+    "not dead",
+    "Chrome >= 60",
+    "Firefox >= 60",
+    "Firefox ESR",
+    "iOS >= 12",
+    "Safari >= 12"
+  ],
+  "files": [
+    "dist",
+    "src/**/*.js"
+  ],
+  "standard": {
+    "ignore": [
+      "/dist/",
+      "/gemfiles/",
+      "/test/",
+      "/vendor/"
+    ]
+  },
+  "version": "0.5.0",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  }
+}
